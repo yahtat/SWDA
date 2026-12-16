@@ -1,0 +1,11 @@
+{
+  "trace": [
+    {"event": "start", "limits": {"max_rounds": 1, "max_retries_per_handoff": 2, "estimated_token_budget": 900}, "sources": {"Annex A": "provided exercise MO library", "Annex B": "unverified exercise excerpts"}},
+    {"event": "agent_handoff", "message": {"actor": "trainee", "source_ids": ["S1", "S3"]}, "retry_count": 0},
+    {"event": "agent_handoff", "message": {"actor": "provider", "source_ids": ["S2", "S4"]}, "retry_count": 0},
+    {"event": "agent_handoff", "message": {"actor": "employer", "source_ids": ["S3"]}, "retry_count": 0},
+    {"event": "pattern_created", "pattern_id": "RP-001", "review": {"approval": "not_permitted", "evidence_strength": "weak: unverified exercise excerpts; simulated contributions are not evidence"}},
+    {"event": "limits_checked", "rounds_used": 1, "estimated_tokens": 650, "budget": {"max_rounds": 1, "max_retries_per_handoff": 2, "estimated_token_budget": 900}}
+  ],
+  "evaluation": {"passed": true, "checks": {"risk_only_label": true, "source_simulation_assumptions_separated": true, "review_cannot_approve": true, "all_actor_removal_checks": true, "single_actor_separate": true, "bounded_rounds": true}}
+}

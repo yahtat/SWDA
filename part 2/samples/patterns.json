@@ -1,0 +1,33 @@
+[
+  {
+    "id": "RP-001",
+    "status": "SIMULATED_RISK_PATTERN_FOR_HUMAN_REVIEW",
+    "source_material": [
+      {"id": "S1", "label": "unverified Annex B exercise excerpt", "text": "I signed up for a short course, then found out it’s only available as part of a longer diploma. Feels misleading."},
+      {"id": "S2", "label": "unverified Annex B exercise excerpt", "text": "Almost $600 for basic cleaning training? How is that worth it?"},
+      {"id": "S3", "label": "unverified Annex B exercise excerpt", "text": "A marketing agent kept pushing my elderly mum to use her credits and mentioned a cash reward. Not sure what the course even was."},
+      {"id": "S4", "label": "unverified Annex B exercise excerpt", "text": "Nobody in my class ever fails. Feels like providers just pass everyone to keep the funding"}
+    ],
+    "simulated_behaviour": {
+      "label": "fictional scripted scenario; not observed behaviour",
+      "actors": [
+        {"actor": "trainee", "contribution": "May seek a credit-linked course; possible participant contribution is enrolment or reporting, not proof of misconduct.", "benefit": "training access", "flow": "credit use could benefit another actor", "source_ids": ["S1", "S3"], "assumptions": ["The excerpt may describe pressure, not agreement or a transaction."]},
+        {"actor": "provider", "contribution": "Could benefit from enrolment or funding; a hypothetical contribution is course/assessment representation.", "benefit": "enrolment or funding", "flow": "a hypothetical claim or course-fee flow", "source_ids": ["S2", "S4"], "assumptions": ["S4 is an unverified perception and does not establish pass rates or claims."]},
+        {"actor": "employer", "contribution": "Could seek a workforce or training benefit; hypothetical contribution is employment/placement representation.", "benefit": "training or workforce benefit", "flow": "a hypothetical subsidy or placement flow", "source_ids": ["S3"], "assumptions": ["No employer is identified in Annex B; this role is a scenario assumption."]}
+      ],
+      "benefits": ["enrolment or funding", "training access", "training or workforce benefit"],
+      "flows": ["a hypothetical claim or course-fee flow", "a hypothetical subsidy or placement flow", "credit use could benefit another actor"]
+    },
+    "assumptions": ["No employer is identified in Annex B; this role is a scenario assumption.", "S4 is an unverified perception and does not establish pass rates or claims.", "The excerpt may describe pressure, not agreement or a transaction."],
+    "actor_removal": {
+      "trainee": {"remaining_actors": ["provider", "employer"], "joint_pattern_survives": false, "interpretation": "removal breaks this scripted three-role pattern; remaining conduct requires separate review"},
+      "provider": {"remaining_actors": ["trainee", "employer"], "joint_pattern_survives": false, "interpretation": "removal breaks this scripted three-role pattern; remaining conduct requires separate review"},
+      "employer": {"remaining_actors": ["trainee", "provider"], "joint_pattern_survives": false, "interpretation": "removal breaks this scripted three-role pattern; remaining conduct requires separate review"}
+    },
+    "single_actor_misconduct": {"separate_from_collusion": true, "note": "Any one actor acting alone is a distinct hypothesis, not collusion."},
+    "mo_classification": {"status": "variation", "matches": ["MO-01"], "rationale": "Scenario shares the broad multi-role claim-benefit structure only; dormant entities are not described by Annex B and no claim is established.", "not_a_finding": true},
+    "testing_data_needed": ["verified entity/ownership and operating-status records", "consented training and attendance records", "assessment and claim records", "payment/benefit flow records", "independent audit results"],
+    "review": {"source_refs_valid": true, "evidence_strength": "weak: unverified exercise excerpts; simulated contributions are not evidence", "mo_library": ["MO-01", "MO-02"], "approval": "not_permitted", "assumptions_checked": 3},
+    "human_approval": {"required": true, "decision": "PENDING"}
+  }
+]
